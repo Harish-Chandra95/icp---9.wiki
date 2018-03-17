@@ -48,7 +48,7 @@
 
 **Screenshots of the Assignment.**
 
-Index page
+Insert page
 ![](https://github.com/Harish-Chandra95/icp---9/blob/master/Documentation/index%20js.png)
 
 Search page
